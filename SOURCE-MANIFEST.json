@@ -1,0 +1,26 @@
+{
+  "source_commit": "545228d26f9924e84f0ac5a3d73e6289688360c2",
+  "copy_rule": "Listed source files are copied byte-for-byte from this study commit. README, NOTICE, LICENSE, .gitignore, PUBLICATION_RIGHTS_REVIEW.md and this manifest are release packaging, not frozen study evidence.",
+  "files": {
+    "forecast.py": "715d6b2b39071de6ac24d0ad04a7c87bc2fb622b433d9f2fb936af316bd1b36b",
+    "replay.py": "8ce9a32dc380f4c5663eb82bdbe06c01407aa60fc1ed1f2d222eec751111dad5",
+    "check_replay.py": "54891f11d52b872af668f34aba6f78f746ef1e87fdb7a8f6e15bd78a421bb4ef",
+    "attribution.py": "a2a9f284b6e5f183165d509063562a803f9f9aad1af9b71e3ea2383e4e37b842",
+    "intercept_check.py": "405349d97fbb92612ca54de04eb4b0dfd1b3e221e6959ea5f006916d75092a0a",
+    "a2_check.py": "e0ec0ad5d242f886a35492e2cf7c966759aa8d20e7edab103374a2b47d139d2f",
+    "weekday_check.py": "4935b506ed41abfa5f7ba3d63c3ef78c559f78ae09c9fd99619d7b913b0eb7cc",
+    "figure2_check.py": "0530f8557684ffc3b5634c26e38dc992c0dd4136f2bca6237c52e3c9ff87e8e5",
+    "MARKET-INPUTS.json": "1608b1af1a629c08a3cff45500a8486f201931d1faece1d161386b7c54733aab",
+    "RESULTS.json": "e79b792a4c86e26533cc942388d552f6182569f253160db26a439f0cce0182a7",
+    "ATTRIBUTION.md": "771ba86d29cfda3ecae79a230bd70e9e01a06fb49b9218d07bb211d8fcf1736f",
+    "INTERCEPT-RESULT.md": "a34ada088912e462a52edffd2f6beac95ff05f448e8be5507ff82320a3b16d00",
+    "A2-DECISION.md": "700a6c7a049c711739b9f9c0193b99b33aac1050ec791d9917b97ac09335e95e",
+    "A2-RESULTS.csv": "c029173bde1713f90693e8559bf3348445c99c38a761b975a3f71905263a80d2",
+    "WEEKDAY-DECISION.md": "dda51864a763b29f251e137e294b567a0f369f8b6daf367d363823689a88832c",
+    "WEEKDAY-OUTPUT.txt": "827823dd8eb4047cc0ef26994bd2e0914952fdf2a4e357bbf0789c13ed2da1b4",
+    "FIGURE2-DECISION.md": "55eb736c30627153a9d91c21dc8f41e9cdd32e7344a16de3019538162c3a3372"
+  },
+  "withheld": {
+    "FIGURE2-OUTPUT.txt": "The dated checkpoint table includes a normalized vendor benchmark path. It remains in private evidence; the public package retains only its qualitative aggregate interpretation."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "DXY.INDX": {
+    "endpoint": "https://eodhd.com/api/eod/DXY.INDX",
+    "query": {
+      "from": "2017-02-23",
+      "to": "2024-02-23",
+      "period": "d",
+      "fmt": "json"
+    },
+    "file": "DXY.INDX.json",
+    "sha256": "c0e9d42d7c78b2c8fa6e9f7d9b5034752adcc66029a25bf1e4b43082c515f95a",
+    "rows": 1821,
+    "first_date": "2017-02-23",
+    "last_date": "2024-02-23"
+  },
+  "BTC-USD.CC": {
+    "endpoint": "https://eodhd.com/api/eod/BTC-USD.CC",
+    "query": {
+      "from": "2017-02-23",
+      "to": "2024-02-23",
+      "period": "d",
+      "fmt": "json"
+    },
+    "file": "BTC-USD.CC.json",
+    "sha256": "859d97c0bfd63b2e108a59ad5d67d25e79641819f840e9b2bbe7825be2332c47",
+    "rows": 2557,
+    "first_date": "2017-02-23",
+    "last_date": "2024-02-23"
+  },
+  "daily": {
+    "source_file": "XBTEUR-development.csv",
+    "source_sha256": "ab86159cf084ddd0909d3eadc940c2cf592abcf06575d032a1625dfa77bbe528",
+    "file": "kraken-daily.csv",
+    "sha256": "92da8384cb97d1352af9eb303b98fd86318c5c594b456115740984245e7ae9d5",
+    "first_date_utc": "2021-10-01",
+    "last_date_utc": "2024-02-23",
+    "rows": 876,
+    "missing_bars": 0,
+    "missing_midnight_bars": 0
+  },
+  "hourly": {
+    "archive_member": "XBTEUR_60.csv",
+    "pinned_archive_sha256": "bc273e9027470b07d790a7fa4df9bb43f0dfc527c20c6ecae48402e123e7b1c7",
+    "file": "kraken-hourly.csv",
+    "sha256": "17592e41601832483c600462b883302dceba190ced4efe579b572ed2a16912f0",
+    "first_date_utc": "2021-10-01",
+    "last_date_utc": "2024-02-23",
+    "rows": 21017,
+    "missing_bars": 7,
+    "missing_midnight_bars": 0
+  },
+  "kraken_cross_check": {
+    "expected_days": 876,
+    "matching_midnight_opens": 876,
+    "matching_end_of_day_closes": 876
+  },
+  "kraken_archive_provenance": "Hourly rows came from the existing Kraken OHLCVT archive pinned and verified by Experiment 008. A new full archive checksum pass was stopped for I/O duration. Both bounded extracts were hashed before the cross-check. The pinned Kraken daily extract was verified in full before slicing."
+}
